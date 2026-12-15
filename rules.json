@@ -1,0 +1,542 @@
+{
+  "countries": {
+    "thailand": {
+      "name": "Thailand",
+      "flag": "🇹🇭",
+      "currency": "THB",
+      "entryTypes": [
+        {
+          "id": "th-exempt-30",
+          "label": "Visa exemption, 30 days (60 countries, since 15 Sep 2026)",
+          "days": 30,
+          "extension": {
+            "days": 30,
+            "fee": "1,900 THB",
+            "where": "any Thai immigration office, form TM.7, at the officer's discretion"
+          },
+          "notes": [
+            "Since 15 September 2026 the old 60-day exemption is gone. Most Western passports now get 30 days.",
+            "Entering over land under the exemption is generally limited to twice per calendar year (nationals of Malaysia, Brunei, Indonesia and Singapore are exempt from this limit; flights do not count).",
+            "Officers can ask for an onward ticket that leaves Thailand within your permitted stay."
+          ]
+        },
+        {
+          "id": "th-bilateral-30",
+          "label": "Bilateral agreement, 30 days (e.g. Russia)",
+          "days": 30,
+          "extension": {
+            "days": 30,
+            "fee": "1,900 THB",
+            "where": "Thai immigration office, at the officer's discretion"
+          },
+          "notes": [
+            "Some passports (for example Russia) get 30 days under a bilateral agreement rather than the 60-country list."
+          ]
+        },
+        {
+          "id": "th-exempt-15",
+          "label": "Visa exemption, 15 days (Seychelles, Mauritius)",
+          "days": 15,
+          "extension": null,
+          "notes": [
+            "Land entries are limited to twice per calendar year."
+          ]
+        },
+        {
+          "id": "th-tourist-60",
+          "label": "Tourist visa (TR), 60 days",
+          "days": 60,
+          "extension": {
+            "days": 30,
+            "fee": "1,900 THB",
+            "where": "Thai immigration office"
+          },
+          "notes": [
+            "Check the stamp in your passport: it is the date that counts, not the visa's validity."
+          ]
+        },
+        {
+          "id": "th-custom",
+          "label": "Other / I know my number of days",
+          "days": null,
+          "custom": true,
+          "extension": null,
+          "notes": []
+        }
+      ],
+      "fine": {
+        "type": "perDayCap",
+        "perDay": 500,
+        "cap": 20000,
+        "currency": "THB",
+        "text": "500 THB per day, capped at 20,000 THB (reached at 40 days).",
+        "bans": [
+          {
+            "overDays": 90,
+            "text": "Over 90 days and you leave voluntarily: 1-year re-entry ban."
+          },
+          {
+            "overDays": 365,
+            "text": "Over 1 year (voluntary): 3-year ban. If caught by police instead: up to 5 years."
+          },
+          {
+            "overDays": 1095,
+            "text": "Over 3 years (voluntary): 5-year ban."
+          },
+          {
+            "overDays": 1825,
+            "text": "Over 5 years (voluntary): 10-year ban."
+          }
+        ]
+      },
+      "arrivalCard": {
+        "name": "TDAC (Thailand Digital Arrival Card)",
+        "required": true,
+        "window": "within 3 days before arrival",
+        "fee": "free",
+        "officialUrl": "https://tdac.immigration.go.th/",
+        "warning": "Copycat sites charge fees for TDAC. The official form is free."
+      },
+      "sources": [
+        {
+          "title": "TAT: new 30-day and 15-day visa exemption rules from 15 September 2026",
+          "url": "https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/"
+        },
+        {
+          "title": "Nation Thailand: 30-day visa exemption list from 15 September 2026",
+          "url": "https://www.nationthailand.com/news/40070641"
+        },
+        {
+          "title": "Thai Embassy: overstay regulations",
+          "url": "https://canberra.thaiembassy.org/en/content/overstay-regulations-3"
+        }
+      ]
+    },
+    "vietnam": {
+      "name": "Vietnam",
+      "flag": "🇻🇳",
+      "currency": "VND",
+      "entryTypes": [
+        {
+          "id": "vn-exempt-45",
+          "label": "Visa exemption, 45 days (24 European countries, Japan, Korea, Russia)",
+          "days": 45,
+          "extension": null,
+          "notes": [
+            "The 45-day waiver runs until 14 March 2028 for the original 12 countries and until 14 August 2028 for the 12 added in August 2025.",
+            "To stay longer, leave and come back on an e-visa (up to 90 days)."
+          ]
+        },
+        {
+          "id": "vn-evisa",
+          "label": "E-visa (up to 90 days, use the end date printed on it)",
+          "days": null,
+          "endDate": true,
+          "extension": null,
+          "notes": [
+            "The end date printed on your e-visa is your last legal day in Vietnam, whatever day you entered."
+          ]
+        },
+        {
+          "id": "vn-asean-30",
+          "label": "ASEAN exemption, 30 days (Thailand, Malaysia, Singapore, Indonesia, Cambodia, Laos, Myanmar)",
+          "days": 30,
+          "extension": null,
+          "notes": []
+        },
+        {
+          "id": "vn-ph-21",
+          "label": "Philippines passport, 21 days",
+          "days": 21,
+          "extension": null,
+          "notes": []
+        },
+        {
+          "id": "vn-bn-14",
+          "label": "Brunei passport, 14 days",
+          "days": 14,
+          "extension": null,
+          "notes": []
+        },
+        {
+          "id": "vn-phuquoc-30",
+          "label": "Phu Quoc island only, 30 days (any passport)",
+          "days": 30,
+          "extension": null,
+          "notes": [
+            "Valid only on Phu Quoc island. Leaving the island for mainland Vietnam needs a proper visa."
+          ]
+        },
+        {
+          "id": "vn-custom",
+          "label": "Other / I know my number of days",
+          "days": null,
+          "custom": true,
+          "extension": null,
+          "notes": []
+        }
+      ],
+      "fine": {
+        "type": "brackets",
+        "currency": "VND",
+        "text": "Fixed fine per overstay (not per day) under Decree 282/2025, in force since 15 December 2025. From 16 days on, deportation is possible.",
+        "brackets": [
+          {
+            "from": 1,
+            "to": 15,
+            "min": 500000,
+            "max": 2000000
+          },
+          {
+            "from": 16,
+            "to": 29,
+            "min": 5000000,
+            "max": 10000000
+          },
+          {
+            "from": 30,
+            "to": 59,
+            "min": null,
+            "max": 15000000
+          },
+          {
+            "from": 60,
+            "to": 89,
+            "min": null,
+            "max": 20000000
+          },
+          {
+            "from": 90,
+            "to": 179,
+            "min": null,
+            "max": 25000000
+          },
+          {
+            "from": 180,
+            "to": 364,
+            "min": null,
+            "max": 30000000
+          },
+          {
+            "from": 365,
+            "to": 100000,
+            "min": null,
+            "max": 40000000
+          }
+        ],
+        "bans": [
+          {
+            "overDays": 16,
+            "text": "16 days or more: deportation and a later entry ban are possible.",
+            "inclusive": true
+          }
+        ]
+      },
+      "arrivalCard": {
+        "name": "No arrival card",
+        "required": false,
+        "window": "",
+        "fee": "",
+        "officialUrl": "https://evisa.gov.vn/",
+        "warning": "If you need an e-visa, apply only on the official portal evisa.gov.vn. Agency sites charge extra."
+      },
+      "sources": [
+        {
+          "title": "MOFA Vietnam: visa exemption list",
+          "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html"
+        },
+        {
+          "title": "Tuoi Tre: 45-day waivers for 12 more countries from 15 August 2025",
+          "url": "https://news.tuoitre.vn/vietnam-grants-45-day-visa-waivers-to-citizens-of-12-countries-starting-august-15-103250811165513466.htm"
+        },
+        {
+          "title": "VnExpress: overstay fines doubled from 15 December 2025",
+          "url": "https://e.vnexpress.net/news/news/vietnam-doubles-visa-overstay-penalties-for-foreigners-to-1-520-4994126.html"
+        }
+      ]
+    },
+    "indonesia": {
+      "name": "Indonesia (Bali)",
+      "flag": "🇮🇩",
+      "currency": "IDR",
+      "entryTypes": [
+        {
+          "id": "id-voa-30",
+          "label": "Visa on Arrival / e-VOA, 30 days",
+          "days": 30,
+          "extension": {
+            "days": 30,
+            "fee": "about IDR 500,000",
+            "where": "online via the immigration e-visa site or an immigration office, once, before day 30"
+          },
+          "notes": [
+            "Apply for the extension before your 30 days run out. Late extensions are not possible."
+          ]
+        },
+        {
+          "id": "id-free-30",
+          "label": "Visa-free, 30 days (ASEAN passports)",
+          "days": 30,
+          "extension": null,
+          "notes": [
+            "Visa-free entry cannot be extended."
+          ]
+        },
+        {
+          "id": "id-custom",
+          "label": "Other / I know my number of days",
+          "days": null,
+          "custom": true,
+          "extension": null,
+          "notes": []
+        }
+      ],
+      "fine": {
+        "type": "perDay",
+        "perDay": 1000000,
+        "currency": "IDR",
+        "text": "IDR 1,000,000 per day of overstay (since May 2019). Long overstays lead to detention and deportation.",
+        "bans": [
+          {
+            "overDays": 60,
+            "text": "Over 60 days: detention, deportation and an entry ban are likely."
+          }
+        ]
+      },
+      "arrivalCard": {
+        "name": "All Indonesia arrival card",
+        "required": true,
+        "window": "within 72 hours before arrival (earlier is rejected)",
+        "fee": "free",
+        "officialUrl": "https://allindonesia.imigrasi.go.id/",
+        "warning": "Mandatory at all international airports since 1 October 2025. The official card is free."
+      },
+      "sources": [
+        {
+          "title": "Indonesia e-Visa FAQ (Immigration)",
+          "url": "https://evisa.imigrasi.go.id/front/faq/59e5c2c3-525d-485b-928b-ed25079d0fd1"
+        },
+        {
+          "title": "Coconuts Bali: overstay fine raised to IDR 1 million per day",
+          "url": "https://coconuts.co/bali/news/fine-for-foreigners-who-overstay-in-indonesia-raised-to-idr1-million-per-day-starting-this-month"
+        },
+        {
+          "title": "Wego: All Indonesia arrival card",
+          "url": "https://blog.wego.com/all-indonesia-arrival-card/"
+        }
+      ]
+    },
+    "malaysia": {
+      "name": "Malaysia",
+      "flag": "🇲🇾",
+      "currency": "MYR",
+      "entryTypes": [
+        {
+          "id": "my-90",
+          "label": "90 days visa-free (most of Europe, US, UK, Australia...)",
+          "days": 90,
+          "extension": null,
+          "notes": [
+            "The date written on your entry stamp or e-gate record is what counts."
+          ]
+        },
+        {
+          "id": "my-30",
+          "label": "30 days visa-free (some passports, e.g. most of ASEAN)",
+          "days": 30,
+          "extension": null,
+          "notes": []
+        },
+        {
+          "id": "my-14",
+          "label": "14 days visa-free",
+          "days": 14,
+          "extension": null,
+          "notes": []
+        },
+        {
+          "id": "my-custom",
+          "label": "Other / I know my number of days",
+          "days": null,
+          "custom": true,
+          "extension": null,
+          "notes": []
+        }
+      ],
+      "fine": {
+        "type": "brackets",
+        "currency": "MYR",
+        "text": "Compound fines announced on 5 September 2025. Over 90 days goes to investigation and court.",
+        "brackets": [
+          {
+            "from": 1,
+            "to": 30,
+            "perDay": 30,
+            "max": 900
+          },
+          {
+            "from": 31,
+            "to": 60,
+            "min": 1000,
+            "max": 1000
+          },
+          {
+            "from": 61,
+            "to": 90,
+            "min": 2000,
+            "max": 2000
+          },
+          {
+            "from": 91,
+            "to": 100000,
+            "min": null,
+            "max": null,
+            "court": true
+          }
+        ],
+        "bans": [
+          {
+            "overDays": 90,
+            "text": "Over 90 days: investigation, prosecution and likely blacklisting."
+          }
+        ]
+      },
+      "arrivalCard": {
+        "name": "MDAC (Malaysia Digital Arrival Card)",
+        "required": true,
+        "window": "within 3 days before arrival",
+        "fee": "free",
+        "officialUrl": "https://imigresen-online.imi.gov.my/mdac/main",
+        "warning": "Some travellers are exempt, check the official site. The official card is free."
+      },
+      "sources": [
+        {
+          "title": "Malay Mail: overstay compounds up to 90 days",
+          "url": "https://www.malaymail.com/news/malaysia/2025/09/05/foreigners-who-overstay-no-more-than-90-days-to-be-issued-compound-says-saifuddin-nasution/190124"
+        },
+        {
+          "title": "Immigration Department of Malaysia",
+          "url": "https://www.imi.gov.my/"
+        }
+      ]
+    }
+  },
+  "passports": {
+    "thailand30": [
+      "Australia",
+      "Austria",
+      "Bahrain",
+      "Belgium",
+      "Bulgaria",
+      "Bhutan",
+      "Brunei",
+      "Canada",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Fiji",
+      "Finland",
+      "France",
+      "Georgia",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Iceland",
+      "Indonesia",
+      "India",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Jordan",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Latvia",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Malta",
+      "Malaysia",
+      "Maldives",
+      "Netherlands",
+      "New Zealand",
+      "Norway",
+      "Oman",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Qatar",
+      "Romania",
+      "Saudi Arabia",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "South Africa",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Taiwan",
+      "Turkiye",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States"
+    ],
+    "thailandBilateral30": [
+      "Russia"
+    ],
+    "vietnam45": [
+      "Denmark",
+      "Finland",
+      "Germany",
+      "Norway",
+      "Sweden",
+      "United Kingdom",
+      "France",
+      "Italy",
+      "Japan",
+      "South Korea",
+      "Russia",
+      "Spain",
+      "Belgium",
+      "Bulgaria",
+      "Croatia",
+      "Czechia",
+      "Hungary",
+      "Luxembourg",
+      "Netherlands",
+      "Poland",
+      "Romania",
+      "Slovakia",
+      "Slovenia",
+      "Switzerland"
+    ],
+    "vietnamAsean": {
+      "Thailand": 30,
+      "Malaysia": 30,
+      "Singapore": 30,
+      "Indonesia": 30,
+      "Cambodia": 30,
+      "Laos": 30,
+      "Myanmar": 30,
+      "Philippines": 21,
+      "Brunei": 14
+    },
+    "vietnam45UntilEarly": [
+      "Denmark",
+      "Finland",
+      "Germany",
+      "Norway",
+      "Sweden",
+      "United Kingdom",
+      "France",
+      "Italy",
+      "Japan",
+      "South Korea",
+      "Russia",
+      "Spain"
+    ]
+  }
+}
